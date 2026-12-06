@@ -1,2 +1,2 @@
 # VERILOG
-ALL TOPICS
+My Verilog and RTL learning journey
